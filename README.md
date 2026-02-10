@@ -582,9 +582,9 @@ The `project-views` folder contains images and demos of the application:
 
 | File | Description |
 |------|-------------|
-| [](./project-views/fiverr-clone.gif) | Animated demo of application features |
-| [](./project-views/fiverr-clone-desktop.png) | Desktop view screenshot |
-| [](./project-views/fiverr-clone-mobile.png) | Mobile view screenshot |
+| ![Live Demo](./project-views/fiverr-clone.gif) | Animated demo of application features |
+| ![Desktop View](./project-views/fiverr-clone-desktop.png) | Desktop view screenshot |
+| ![Mobile View](./project-views/fiverr-clone-mobile.png) | Mobile view screenshot |
 
 These showcase the responsive design and user interface across different devices.
 
