@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@keyframes sideIn {
+  from {
+    transform: translateX(-300px);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@layer components {
+  .animate-sideIn {
+    animation-name: sideIn;
+    animation-iteration-count: 1;
+    animation-duration: 300ms;
+    animation-direction: normal;
+    animation-fill-mode: forwards;
+  }
+}
+
+* {
+  box-sizing: border-box !important;
+}
